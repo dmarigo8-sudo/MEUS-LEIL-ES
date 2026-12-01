@@ -1,76 +1,6 @@
 {
- "atualizado": "30/11/2026 11:38",
+ "atualizado": "01/12/2026 18:59",
  "L": [
-  [
-   "2026-11-30",
-   "19:00",
-   "Leilão Basca por Elas",
-   "Equinos",
-   "por Elas Crioulo Porto Alegre - RS",
-   "91858-leilao-basca-por-elas",
-   "25653-catalogo-do-leilao-em-pdf",
-   "banners/91858.jpg"
-  ],
-  [
-   "2026-11-30",
-   "19:00",
-   "Leilão Nelore Paranã - Especial Final de Ano",
-   "Nelore",
-   "Ano Nelore PO São Paulo - SP",
-   "91838-leilao-nelore-parana-especial-final-de-ano",
-   "25643-catalogo-do-leilao-em-pdf",
-   "banners/91838.jpg"
-  ],
-  [
-   "2026-11-30",
-   "19:00",
-   "Leilão Presencial de Natal Géo & Convidados",
-   "Gado de Corte",
-   "Pedro Leopoldo - MG",
-   "91870-leilao-presencial-de-natal-geo-convidados",
-   "",
-   "banners/91870.jpg"
-  ],
-  [
-   "2026-11-30",
-   "19:30",
-   "4° Grupo Suprema - 5ª Etapa",
-   "Maquinários",
-   "5ª Etapa OUTROS Londrina - PR",
-   "91895-4-grupo-suprema-5-etapa",
-   "25665-catalogo-do-leilao-em-pdf",
-   "banners/91895.jpg"
-  ],
-  [
-   "2026-11-30",
-   "19:30",
-   "Leilão Virtual Quarter Horse Selection",
-   "Equinos",
-   "Selection Quarto de Milha Londrina - PR",
-   "91864-leilao-virtual-quarter-horse-selection",
-   "",
-   "banners/91864.jpg"
-  ],
-  [
-   "2026-11-30",
-   "20:00",
-   "Leilão Virtual Fazenda API - Etapa Matrizes",
-   "Nelore",
-   "Etapa Matrizes Nelore PO Catu - BA",
-   "91677-leilao-virtual-fazenda-api-etapa-matrizes",
-   "25646-catalogo-do-leilao-em-pdf",
-   "banners/91677.jpg"
-  ],
-  [
-   "2026-11-30",
-   "20:00",
-   "Mega Leilão CPEX 2026 - Edição Leite",
-   "Leite",
-   "Edição Leite Girolando Mogi Mirim - SP",
-   "91873-mega-leilao-cpex-2026-edicao-leite",
-   "25673-catalogo-do-leilao-em-pdf",
-   "banners/91873.jpg"
-  ],
   [
    "2026-12-01",
    "19:00",
@@ -84,11 +14,11 @@
   [
    "2026-12-01",
    "19:30",
-   "2° Leilão Virtual Máquinas & Implementos DGF - Live",
+   "2° Virtual Máquinas & Implementos DGF - Live",
    "Maquinários",
    "Live OUTROS Londrina - PR",
-   "91884-2-leilao-virtual-maquinas-implementos-dgf-live",
-   "",
+   "91884-2-virtual-maquinas-implementos-dgf-live",
+   "25691-catalogo-do-leilao-em-pdf",
    "banners/91884.jpg"
   ],
   [
@@ -148,18 +78,8 @@
    "Maquinários",
    "DGF 1ª Etapa OUTROS Londrina - PR",
    "91882-2-leilao-virtual-maquinas-implementos-dgf-1-etapa",
-   "",
+   "25690-catalogo-do-leilao-em-pdf",
    "banners/91882.jpg"
-  ],
-  [
-   "2026-12-02",
-   "20:00",
-   "Mega Leilão CPEX 2026 - Edição Leite;",
-   "Outros",
-   "Edição Leite; Sindi Mogi Mirim - SP",
-   "91875-mega-leilao-cpex-2026-edicao-leite",
-   "25675-catalogo-do-leilao-em-pdf",
-   "banners/91875.jpg"
   ],
   [
    "2026-12-03",
@@ -168,7 +88,7 @@
    "Nelore",
    "Amigos Nelore PO São Paulo - SP",
    "91698-leilao-faria-lima-amigos",
-   "25669-catalogo-do-leilao-em-pdf",
+   "25686-catalogo-do-leilao-em-pdf",
    "banners/91698.jpg"
   ],
   [
@@ -178,7 +98,7 @@
    "Outros",
    "Ultrablack Londrina - PR",
    "91859-leilao-cattoni-origem-selecao-e-futuro",
-   "",
+   "25681-catalogo-do-leilao-em-pdf",
    "banners/91859.jpg"
   ],
   [
@@ -188,7 +108,7 @@
    "Nelore",
    "do Chicão Nelore PO Londrina - PR",
    "91877-leilao-selecao-especial-do-chicao",
-   "",
+   "25693-catalogo-do-leilao-em-pdf",
    "banners/91877.jpg"
   ],
   [
@@ -224,11 +144,21 @@
   [
    "2026-12-04",
    "19:00",
+   "1° Leilão de Embriões Embryo Select",
+   "Outros",
+   "sexta-feira 04 DEZ Horário 19:00 1° Leilão de Embriões Embryo Select Braford",
+   "91907-1-leilao-de-embrioes-embryo-select",
+   "25680-catalogo-do-leilao-em-pdf",
+   "banners/91907.jpg"
+  ],
+  [
+   "2026-12-04",
+   "19:00",
    "Leilão Raízes do Futuro",
    "Nelore",
    "do Futuro Nelore PO Salvador - BA",
    "91803-leilao-raizes-do-futuro",
-   "",
+   "25676-catalogo-do-leilao-em-pdf",
    "banners/91803.jpg"
   ],
   [
@@ -268,7 +198,7 @@
    "Nelore",
    "Pedro Nelore PO São Paulo - SP",
    "91679-2-leilao-nelore-sao-pedro",
-   "",
+   "25688-catalogo-do-leilao-em-pdf",
    "banners/91679.jpg"
   ],
   [
@@ -278,7 +208,7 @@
    "Nelore",
    "ABS Z Nelore PO Londrina - PR",
    "91849-1-leilao-virtual-abs-z",
-   "",
+   "25684-catalogo-do-leilao-em-pdf",
    "banners/91849.jpg"
   ],
   [
@@ -288,7 +218,7 @@
    "Leite",
    "EmBASAdos Gir Leiteiro Gir Londrina - PR",
    "91879-leilao-embasados-gir-leiteiro",
-   "",
+   "25678-catalogo-do-leilao-em-pdf",
    "banners/91879.jpg"
   ],
   [
@@ -328,7 +258,7 @@
    "Nelore",
    "Bomm Nelore PO Londrina - PR",
    "91851-leilao-genetica-em-evidencia-nelore-bomm",
-   "",
+   "25683-catalogo-do-leilao-em-pdf",
    "banners/91851.jpg"
   ],
   [
@@ -363,11 +293,11 @@
   ],
   [
    "2026-12-06",
-   "19:00",
-   "Leilão Reconquista",
+   "18:30",
+   "Leilão Produção Reconquista",
    "Outros",
    "Londrina - PR",
-   "91862-leilao-reconquista",
+   "91862-leilao-producao-reconquista",
    "",
    "banners/91862.jpg"
   ],
@@ -404,16 +334,6 @@
   [
    "2026-12-08",
    "19:00",
-   "2º Leilão Virtual Matrizes Mato Verde",
-   "Nelore",
-   "Mato Verde Nelore PO Londrina - PR",
-   "91814-2-leilao-virtual-matrizes-mato-verde",
-   "",
-   "banners/91814.jpg"
-  ],
-  [
-   "2026-12-08",
-   "19:00",
    "Leilão Legado Quarto de Milha",
    "Equinos",
    "Milha Quarto de Milha Londrina - PR",
@@ -442,6 +362,16 @@
    "banners/91845.jpg"
   ],
   [
+   "2026-12-08",
+   "20:00",
+   "2º Leilão Virtual Matrizes Mato Verde",
+   "Nelore",
+   "Mato Verde Nelore PO Londrina - PR",
+   "91814-2-leilao-virtual-matrizes-mato-verde",
+   "",
+   "banners/91814.jpg"
+  ],
+  [
    "2026-12-09",
    "19:00",
    "2° Leilão Elite Essência do Nelore",
@@ -450,6 +380,16 @@
    "91887-2-leilao-elite-essencia-do-nelore",
    "",
    "banners/91887.jpg"
+  ],
+  [
+   "2026-12-09",
+   "19:00",
+   "3º Leilão Virtual Schangri - Lá Seleção",
+   "Nelore",
+   "Lá Seleção Nelore PO Londrina - PR",
+   "91816-3-leilao-virtual-schangri-la-selecao",
+   "",
+   "banners/91816.jpg"
   ],
   [
    "2026-12-09",
@@ -463,23 +403,43 @@
   ],
   [
    "2026-12-09",
-   "20:00",
-   "Nelore Shangrilá",
-   "Nelore",
-   "Shangrilá Nelore PO Londrina - PR",
-   "91816-nelore-shangrila",
+   "19:30",
+   "Leilão Maqcampo - Live",
+   "Maquinários",
+   "Live OUTROS Londrina - PR",
+   "91909-leilao-maqcampo-live",
    "",
-   "banners/91816.jpg"
+   "banners/91909.jpg"
+  ],
+  [
+   "2026-12-10",
+   "19:30",
+   "Leilão Maqcampo - 1ª Etapa",
+   "Maquinários",
+   "1ª Etapa OUTROS Londrina - PR",
+   "91910-leilao-maqcampo-1-etapa",
+   "",
+   "banners/91910.jpg"
   ],
   [
    "2026-12-10",
    "20:00",
    "Leilão Elite Bavaresco",
    "Nelore",
-   "Elite Bavaresco Nelore PO Maracaju - MS",
+   "Elite Bavaresco Nelore PO Londrina - PR",
    "91817-leilao-elite-bavaresco",
    "",
    "banners/91817.jpg"
+  ],
+  [
+   "2026-12-11",
+   "19:00",
+   "10º Leilão Jóias da Raça Nelore",
+   "Nelore",
+   "Raça Nelore Nelore PO Teresina - PI",
+   "91822-10-leilao-joias-da-raca-nelore",
+   "",
+   "banners/91822.jpg"
   ],
   [
    "2026-12-11",
@@ -493,13 +453,13 @@
   ],
   [
    "2026-12-11",
-   "20:00",
-   "Leilão Joiás da Raça",
-   "Nelore",
-   "da Raça Nelore PO Teresina - PI",
-   "91822-leilao-joias-da-raca",
+   "19:30",
+   "Leilão Maqcampo - 2ª Etapa",
+   "Maquinários",
+   "2ª Etapa OUTROS Londrina - PR",
+   "91911-leilao-maqcampo-2-etapa",
    "",
-   "banners/91822.jpg"
+   "banners/91911.jpg"
   ],
   [
    "2026-12-11",
@@ -520,6 +480,16 @@
    "91820-22-leilao-virtual-nelore-ceia-2026",
    "",
    "banners/91820.jpg"
+  ],
+  [
+   "2026-12-12",
+   "12:00",
+   "Leilão Maqcampo - 3ª Etapa",
+   "Maquinários",
+   "3ª Etapa OUTROS Londrina - PR",
+   "91912-leilao-maqcampo-3-etapa",
+   "",
+   "banners/91912.jpg"
   ],
   [
    "2026-12-12",
@@ -560,6 +530,16 @@
    "91826-ii-leilao-conexao-genetica-e-amigos",
    "",
    "banners/91826.jpg"
+  ],
+  [
+   "2026-12-13",
+   "09:00",
+   "Leilão Maqcampo - 4ª Etapa",
+   "Maquinários",
+   "4ª Etapa OUTROS Londrina - PR",
+   "91913-leilao-maqcampo-4-etapa",
+   "",
+   "banners/91913.jpg"
   ],
   [
    "2026-12-13",
@@ -660,16 +640,6 @@
    "91834-touros-edap",
    "",
    "banners/91834.jpg"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "6º Leilão Nelore Bank Matrizes",
-   "Nelore",
-   "Bank Matrizes Nelore PO Londrina - PR",
-   "91835-6-leilao-nelore-bank-matrizes",
-   "",
-   "banners/91835.jpg"
   ],
   [
    "2026-12-19",
