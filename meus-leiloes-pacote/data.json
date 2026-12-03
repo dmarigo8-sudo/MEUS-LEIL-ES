@@ -1,86 +1,6 @@
 {
- "atualizado": "01/12/2026 18:59",
+ "atualizado": "03/12/2026 00:13",
  "L": [
-  [
-   "2026-12-01",
-   "19:00",
-   "Leilão Nelore Paranã - Especial Final de Ano.",
-   "Nelore",
-   "Ano. Nelore PO São Paulo - SP",
-   "91791-leilao-nelore-parana-especial-final-de-ano",
-   "25644-catalogo-do-leilao-em-pdf",
-   "banners/91791.jpg"
-  ],
-  [
-   "2026-12-01",
-   "19:30",
-   "2° Virtual Máquinas & Implementos DGF - Live",
-   "Maquinários",
-   "Live OUTROS Londrina - PR",
-   "91884-2-virtual-maquinas-implementos-dgf-live",
-   "25691-catalogo-do-leilao-em-pdf",
-   "banners/91884.jpg"
-  ],
-  [
-   "2026-12-01",
-   "19:30",
-   "Leilão Fazenda Caruana Virtual",
-   "Equinos",
-   "Virtual Quarto de Milha Londrina - PR",
-   "91840-leilao-fazenda-caruana-virtual",
-   "",
-   "banners/91840.jpg"
-  ],
-  [
-   "2026-12-01",
-   "20:00",
-   "Leilão Virtual Circuito Matinha - Matrizes Paridas",
-   "Nelore",
-   "Matrizes Paridas Nelore PO Londrina - PR",
-   "91793-leilao-virtual-circuito-matinha-matrizes-paridas",
-   "25624-catalogo-do-leilao-em-pdf",
-   "banners/91793.jpg"
-  ],
-  [
-   "2026-12-01",
-   "20:00",
-   "Mega Leilão CPEX 2026 - Edição Leite.",
-   "Leite",
-   "Edição Leite. Gir Mogi Mirim - SP",
-   "91874-mega-leilao-cpex-2026-edicao-leite",
-   "25674-catalogo-do-leilao-em-pdf",
-   "banners/91874.jpg"
-  ],
-  [
-   "2026-12-02",
-   "19:00",
-   "Leilão MBS Performance Sale",
-   "Equinos",
-   "Sale Quarto de Milha Jaguariúna - SP",
-   "91839-leilao-mbs-performance-sale",
-   "",
-   "banners/91839.jpg"
-  ],
-  [
-   "2026-12-02",
-   "19:00",
-   "Leilão Nelore Paranã - Especial Final de Ano;",
-   "Nelore",
-   "Ano; Nelore PO São Paulo - SP",
-   "91800-leilao-nelore-parana-especial-final-de-ano",
-   "25645-catalogo-do-leilao-em-pdf",
-   "banners/91800.jpg"
-  ],
-  [
-   "2026-12-02",
-   "19:30",
-   "2° Leilão Virtual Máquinas & Implementos DGF 1ª Etapa",
-   "Maquinários",
-   "DGF 1ª Etapa OUTROS Londrina - PR",
-   "91882-2-leilao-virtual-maquinas-implementos-dgf-1-etapa",
-   "25690-catalogo-do-leilao-em-pdf",
-   "banners/91882.jpg"
-  ],
   [
    "2026-12-03",
    "18:00",
@@ -88,7 +8,7 @@
    "Nelore",
    "Amigos Nelore PO São Paulo - SP",
    "91698-leilao-faria-lima-amigos",
-   "25686-catalogo-do-leilao-em-pdf",
+   "25702-catalogo-do-leilao-em-pdf",
    "banners/91698.jpg"
   ],
   [
@@ -158,7 +78,7 @@
    "Nelore",
    "do Futuro Nelore PO Salvador - BA",
    "91803-leilao-raizes-do-futuro",
-   "25676-catalogo-do-leilao-em-pdf",
+   "25701-catalogo-do-leilao-em-pdf",
    "banners/91803.jpg"
   ],
   [
@@ -172,22 +92,12 @@
    "banners/91868.jpg"
   ],
   [
-   "2026-12-04",
-   "19:30",
-   "3° Leilão Virtual Jumasa e Convidados - 1ª Etapa",
-   "Outros",
-   "1ª Etapa Outros Londrina - PR",
-   "91899-3-leilao-virtual-jumasa-e-convidados-1-etapa",
-   "",
-   "banners/91899.jpg"
-  ],
-  [
    "2026-12-05",
    "12:00",
-   "3° Leilão Virtual Jumasa e Convidados - 2ª Etapa",
+   "3° Leilão Virtual Jumasa e Convidados - 1ª Etapa",
    "Maquinários",
-   "2ª Etapa OUTROS Londrina - PR",
-   "91900-3-leilao-virtual-jumasa-e-convidados-2-etapa",
+   "1ª Etapa OUTROS Londrina - PR",
+   "91900-3-leilao-virtual-jumasa-e-convidados-1-etapa",
    "",
    "banners/91900.jpg"
   ],
@@ -244,10 +154,10 @@
   [
    "2026-12-06",
    "09:00",
-   "3° Leilão Virtual Jumasa e Convidados - 3ª Etapa",
+   "3° Leilão Virtual Jumasa e Convidados - 2ª Etapa",
    "Maquinários",
-   "3ª Etapa OUTROS Londrina - PR",
-   "91903-3-leilao-virtual-jumasa-e-convidados-3-etapa",
+   "2ª Etapa OUTROS Londrina - PR",
+   "91903-3-leilao-virtual-jumasa-e-convidados-2-etapa",
    "",
    "banners/91903.jpg"
   ],
@@ -308,16 +218,16 @@
    "Nelore",
    "Fazenda Império Nelore PO Londrina - PR",
    "91818-4-leilao-virtual-fazenda-imperio",
-   "",
+   "25700-catalogo-do-leilao-em-pdf",
    "banners/91818.jpg"
   ],
   [
    "2026-12-07",
    "20:00",
-   "Embriões Casa Branca Cpex",
+   "Circuito Casa Branca de Embriões",
    "Nelore",
-   "Cpex Nelore PO Mogi Mirim - SP",
-   "91852-embrioes-casa-branca-cpex",
+   "Embriões Nelore PO Mogi Mirim - SP",
+   "91852-circuito-casa-branca-de-embrioes",
    "",
    "banners/91852.jpg"
   ],
@@ -350,16 +260,6 @@
    "91866-4-leilao-virtual-estancia-sankara",
    "",
    "banners/91866.jpg"
-  ],
-  [
-   "2026-12-08",
-   "19:30",
-   "Leilão Caruana.",
-   "Equinos",
-   "Caruana. Quarto de Milha Londrina - PR",
-   "91845-leilao-caruana",
-   "",
-   "banners/91845.jpg"
   ],
   [
    "2026-12-08",
@@ -424,12 +324,22 @@
   [
    "2026-12-10",
    "20:00",
-   "Leilão Elite Bavaresco",
+   "Leilão Virtual Elite RS Agropecuária",
    "Nelore",
-   "Elite Bavaresco Nelore PO Londrina - PR",
-   "91817-leilao-elite-bavaresco",
+   "RS Agropecuária Nelore PO Londrina - PR",
+   "91817-leilao-virtual-elite-rs-agropecuaria",
    "",
    "banners/91817.jpg"
+  ],
+  [
+   "2026-12-11",
+   "18:00",
+   "9ª Edição Leilão Virtual Oferta do Dia",
+   "Gado de Corte",
+   "Dia Gado de Corte Cuiabá - MT",
+   "91916-9-edicao-leilao-virtual-oferta-do-dia",
+   "",
+   "banners/91916.jpg"
   ],
   [
    "2026-12-11",
@@ -514,6 +424,26 @@
   [
    "2026-12-12",
    "14:00",
+   "8° Leilão Giro do Gir",
+   "Leite",
+   "Giro do Gir Gir Salvador - BA",
+   "91918-8-leilao-giro-do-gir",
+   "",
+   "banners/91918.jpg"
+  ],
+  [
+   "2026-12-12",
+   "14:00",
+   "Leilão Novo Tempo Agropecuária",
+   "Leite",
+   "Novo Tempo Agropecuária Girolando Londrina - PR",
+   "91917-leilao-novo-tempo-agropecuaria",
+   "",
+   "banners/91917.jpg"
+  ],
+  [
+   "2026-12-12",
+   "14:00",
    "Sausalito Tarija Experience Sunset",
    "Nelore",
    "sábado 12 DEZ Horário 14:00 Sausalito Tarija Experience Sunset Nelore PO",
@@ -560,6 +490,16 @@
    "91901-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
    "",
    "banners/91901.jpg"
+  ],
+  [
+   "2026-12-13",
+   "10:00",
+   "Leilão Guarita Origens",
+   "Outros",
+   "Leilão Guarita Origens Brangus Londrina - PR",
+   "91919-leilao-guarita-origens",
+   "",
+   "banners/91919.jpg"
   ],
   [
    "2026-12-13",
@@ -634,10 +574,10 @@
   [
    "2026-12-16",
    "20:00",
-   "Touros Edap",
+   "Leilão Virtual Touros Edap",
    "Nelore",
    "Touros Edap Nelore PO Londrina - PR",
-   "91834-touros-edap",
+   "91834-leilao-virtual-touros-edap",
    "",
    "banners/91834.jpg"
   ],
