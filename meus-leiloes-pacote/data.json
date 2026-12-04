@@ -1,66 +1,6 @@
 {
- "atualizado": "03/12/2026 00:13",
+ "atualizado": "04/12/2026 01:51",
  "L": [
-  [
-   "2026-12-03",
-   "18:00",
-   "Leilão Faria Lima & Amigos",
-   "Nelore",
-   "Amigos Nelore PO São Paulo - SP",
-   "91698-leilao-faria-lima-amigos",
-   "25702-catalogo-do-leilao-em-pdf",
-   "banners/91698.jpg"
-  ],
-  [
-   "2026-12-03",
-   "19:00",
-   "Leilão Cattoni: Origem, Seleção e Futuro",
-   "Outros",
-   "Ultrablack Londrina - PR",
-   "91859-leilao-cattoni-origem-selecao-e-futuro",
-   "25681-catalogo-do-leilao-em-pdf",
-   "banners/91859.jpg"
-  ],
-  [
-   "2026-12-03",
-   "19:00",
-   "Leilão Seleção Especial do Chicão",
-   "Nelore",
-   "do Chicão Nelore PO Londrina - PR",
-   "91877-leilao-selecao-especial-do-chicao",
-   "25693-catalogo-do-leilao-em-pdf",
-   "banners/91877.jpg"
-  ],
-  [
-   "2026-12-03",
-   "19:30",
-   "2° Leilão Salvador Quarter Horse",
-   "Equinos",
-   "Horse Quarto de Milha Salvador - BA",
-   "91843-2-leilao-salvador-quarter-horse",
-   "",
-   "banners/91843.jpg"
-  ],
-  [
-   "2026-12-03",
-   "19:30",
-   "3° Leilão Virtual Jumasa e Convidados - Live",
-   "Maquinários",
-   "Live OUTROS Londrina - PR",
-   "91898-3-leilao-virtual-jumasa-e-convidados-live",
-   "",
-   "banners/91898.jpg"
-  ],
-  [
-   "2026-12-03",
-   "20:00",
-   "62° Leilão Baby Gir Calciolandia",
-   "Leite",
-   "Baby Gir Calciolandia Gir Londrina - PR",
-   "91801-62-leilao-baby-gir-calciolandia",
-   "25659-catalogo-do-leilao-em-pdf",
-   "banners/91801.jpg"
-  ],
   [
    "2026-12-04",
    "19:00",
@@ -78,7 +18,7 @@
    "Nelore",
    "do Futuro Nelore PO Salvador - BA",
    "91803-leilao-raizes-do-futuro",
-   "25701-catalogo-do-leilao-em-pdf",
+   "25705-catalogo-do-leilao-em-pdf",
    "banners/91803.jpg"
   ],
   [
@@ -98,7 +38,7 @@
    "Maquinários",
    "1ª Etapa OUTROS Londrina - PR",
    "91900-3-leilao-virtual-jumasa-e-convidados-1-etapa",
-   "",
+   "25712-catalogo-do-leilao-em-pdf",
    "banners/91900.jpg"
   ],
   [
@@ -154,11 +94,21 @@
   [
    "2026-12-06",
    "09:00",
+   "171° Programa de Domingo - Programa e Soma Leilões",
+   "Gado de Corte",
+   "Leilões Gado de Corte Cuiabá - MT",
+   "91934-171-programa-de-domingo-programa-e-soma-leiloes",
+   "",
+   "banners/91934.jpg"
+  ],
+  [
+   "2026-12-06",
+   "09:00",
    "3° Leilão Virtual Jumasa e Convidados - 2ª Etapa",
    "Maquinários",
    "2ª Etapa OUTROS Londrina - PR",
    "91903-3-leilao-virtual-jumasa-e-convidados-2-etapa",
-   "",
+   "25713-catalogo-do-leilao-em-pdf",
    "banners/91903.jpg"
   ],
   [
@@ -178,7 +128,7 @@
    "Nelore",
    "Empreendimentos Nelore PO São Paulo - SP",
    "91775-leilao-virtual-selecao-eliza-empreendimentos",
-   "",
+   "25711-catalogo-do-leilao-em-pdf",
    "banners/91775.jpg"
   ],
   [
@@ -198,7 +148,7 @@
    "Nelore",
    "Fazenda Candelária Nelore PO Cuiabá - MT",
    "91811-leilao-virtual-fazenda-candelaria",
-   "",
+   "25708-catalogo-do-leilao-em-pdf",
    "banners/91811.jpg"
   ],
   [
@@ -218,7 +168,7 @@
    "Nelore",
    "Fazenda Império Nelore PO Londrina - PR",
    "91818-4-leilao-virtual-fazenda-imperio",
-   "25700-catalogo-do-leilao-em-pdf",
+   "25703-catalogo-do-leilao-em-pdf",
    "banners/91818.jpg"
   ],
   [
@@ -268,8 +218,18 @@
    "Nelore",
    "Mato Verde Nelore PO Londrina - PR",
    "91814-2-leilao-virtual-matrizes-mato-verde",
-   "",
+   "25704-catalogo-do-leilao-em-pdf",
    "banners/91814.jpg"
+  ],
+  [
+   "2026-12-09",
+   "09:00",
+   "Shopping de Wagyu Fazenda Bonilha",
+   "Outros",
+   "Wagyu Fazenda Bonilha Wagyu Londrina - PR",
+   "91923-shopping-de-wagyu-fazenda-bonilha",
+   "",
+   "banners/91923.jpg"
   ],
   [
    "2026-12-09",
@@ -330,6 +290,16 @@
    "91817-leilao-virtual-elite-rs-agropecuaria",
    "",
    "banners/91817.jpg"
+  ],
+  [
+   "2026-12-11",
+   "09:00",
+   "Vitrine Holandês",
+   "Leite",
+   "09:00 Vitrine Holandês Holandês Londrina - PR",
+   "91921-vitrine-holandes",
+   "",
+   "banners/91921.jpg"
   ],
   [
    "2026-12-11",
@@ -418,7 +388,7 @@
    "Nelore",
    "Touros Colonial Nelore PO Guanambi - BA",
    "91892-leilao-de-touros-colonial",
-   "",
+   "25709-catalogo-do-leilao-em-pdf",
    "banners/91892.jpg"
   ],
   [
@@ -523,6 +493,16 @@
   ],
   [
    "2026-12-14",
+   "19:30",
+   "6° Mega Remate Máquinas e Implementos",
+   "Maquinários",
+   "Máquinas e Implementos OUTROS Londrina - PR",
+   "91929-6-mega-remate-maquinas-e-implementos",
+   "",
+   "banners/91929.jpg"
+  ],
+  [
+   "2026-12-14",
    "20:00",
    "Matrizes Edap",
    "Nelore",
@@ -553,6 +533,16 @@
   ],
   [
    "2026-12-15",
+   "19:30",
+   "6º Mega Remate Máquinas e Implementos - 1ª Etapa",
+   "Maquinários",
+   "1ª Etapa OUTROS Londrina - PR",
+   "91930-6-mega-remate-maquinas-e-implementos-1-etapa",
+   "",
+   "banners/91930.jpg"
+  ],
+  [
+   "2026-12-15",
    "20:00",
    "Nelore Floc",
    "Nelore",
@@ -573,6 +563,16 @@
   ],
   [
    "2026-12-16",
+   "19:30",
+   "6º Mega Remate Máquinas e Implementos - 2ª Etapa",
+   "Maquinários",
+   "2ª Etapa OUTROS Londrina - PR",
+   "91932-6-mega-remate-maquinas-e-implementos-2-etapa",
+   "",
+   "banners/91932.jpg"
+  ],
+  [
+   "2026-12-16",
    "20:00",
    "Leilão Virtual Touros Edap",
    "Nelore",
@@ -580,6 +580,26 @@
    "91834-leilao-virtual-touros-edap",
    "",
    "banners/91834.jpg"
+  ],
+  [
+   "2026-12-17",
+   "19:30",
+   "6º Mega Remate Máquinas e Implementos - 3ª Etapa",
+   "Maquinários",
+   "3ª Etapa OUTROS Londrina - PR",
+   "91933-6-mega-remate-maquinas-e-implementos-3-etapa",
+   "",
+   "banners/91933.jpg"
+  ],
+  [
+   "2026-12-18",
+   "19:30",
+   "6º Mega Remate Máquinas e Implementos - 4ª Etapa",
+   "Maquinários",
+   "4ª Etapa OUTROS Londrina - PR",
+   "91926-6-mega-remate-maquinas-e-implementos-4-etapa",
+   "",
+   "banners/91926.jpg"
   ],
   [
    "2026-12-19",
@@ -602,6 +622,26 @@
    "banners/91853.jpg"
   ],
   [
+   "2026-12-19",
+   "12:00",
+   "6º Mega Remate Máquinas e Implementos - 5ª Etapa",
+   "Maquinários",
+   "5ª Etapa OUTROS Londrina - PR",
+   "91931-6-mega-remate-maquinas-e-implementos-5-etapa",
+   "",
+   "banners/91931.jpg"
+  ],
+  [
+   "2026-12-20",
+   "09:00",
+   "6º Mega Remate Máquinas e Implementos - 6ª Etapa",
+   "Outros",
+   "6ª Etapa Londrina - PR",
+   "91925-6-mega-remate-maquinas-e-implementos-6-etapa",
+   "",
+   "banners/91925.jpg"
+  ],
+  [
    "2026-12-20",
    "14:00",
    "Programa de Domingo - Leilão Encerramento de Temporada 2026",
@@ -610,6 +650,26 @@
    "91883-programa-de-domingo-leilao-encerramento-de-temporada-2026",
    "",
    "banners/91883.jpg"
+  ],
+  [
+   "2026-12-31",
+   "09:00",
+   "Shopping Sêmen Gir Leiteiro",
+   "Leite",
+   "Leiteiro Londrina - PR",
+   "91927-shopping-semen-gir-leiteiro",
+   "",
+   "banners/91927.jpg"
+  ],
+  [
+   "2026-12-31",
+   "09:00",
+   "Shopping Sêmen Nelore",
+   "Nelore",
+   "Sêmen Nelore Nelore PO Londrina - PR",
+   "91928-shopping-semen-nelore",
+   "",
+   "banners/91928.jpg"
   ]
  ]
 }
