@@ -1,76 +1,6 @@
 {
- "atualizado": "06/12/2026 09:41",
+ "atualizado": "07/12/2026 11:18",
  "L": [
-  [
-   "2026-12-06",
-   "09:00",
-   "171° Programa de Domingo - Programa e Soma Leilões",
-   "Gado de Corte",
-   "Leilões Gado de Corte Cuiabá - MT",
-   "91934-171-programa-de-domingo-programa-e-soma-leiloes",
-   "",
-   "banners/91934.jpg"
-  ],
-  [
-   "2026-12-06",
-   "09:00",
-   "3° Leilão Virtual Jumasa e Convidados - 2ª Etapa",
-   "Maquinários",
-   "2ª Etapa OUTROS Londrina - PR",
-   "91903-3-leilao-virtual-jumasa-e-convidados-2-etapa",
-   "25717-catalogo-do-leilao-em-pdf",
-   "banners/91903.jpg"
-  ],
-  [
-   "2026-12-06",
-   "09:00",
-   "Leilão Genética em Evidência Nelore Bomm",
-   "Nelore",
-   "Bomm Nelore PO Londrina - PR",
-   "91851-leilao-genetica-em-evidencia-nelore-bomm",
-   "25683-catalogo-do-leilao-em-pdf",
-   "banners/91851.jpg"
-  ],
-  [
-   "2026-12-06",
-   "09:00",
-   "Leilão Virtual Seleção Eliza Empreendimentos",
-   "Nelore",
-   "Empreendimentos Nelore PO São Paulo - SP",
-   "91775-leilao-virtual-selecao-eliza-empreendimentos",
-   "25711-catalogo-do-leilao-em-pdf",
-   "banners/91775.jpg"
-  ],
-  [
-   "2026-12-06",
-   "13:00",
-   "Leilão RH Ranch & Amigos 2026.",
-   "Equinos",
-   "de Milha Campos dos Goytacazes - RJ",
-   "91844-leilao-rh-ranch-amigos-2026",
-   "",
-   "banners/91844.jpg"
-  ],
-  [
-   "2026-12-06",
-   "14:00",
-   "Leilão Virtual Fazenda Candelária",
-   "Nelore",
-   "Fazenda Candelária Nelore PO Cuiabá - MT",
-   "91811-leilao-virtual-fazenda-candelaria",
-   "25708-catalogo-do-leilao-em-pdf",
-   "banners/91811.jpg"
-  ],
-  [
-   "2026-12-06",
-   "18:30",
-   "Leilão Produção Reconquista",
-   "Outros",
-   "Londrina - PR",
-   "91862-leilao-producao-reconquista",
-   "",
-   "banners/91862.jpg"
-  ],
   [
    "2026-12-07",
    "19:00",
@@ -98,7 +28,7 @@
    "Nelore",
    "Xito Nelore PO Londrina - PR",
    "91813-1-leilao-virtual-nelore-xito",
-   "",
+   "25729-catalogo-do-leilao-em-pdf",
    "banners/91813.jpg"
   ],
   [
@@ -148,18 +78,8 @@
    "Nelore",
    "do Nelore Nelore PO Teresina - PI",
    "91887-2-leilao-elite-essencia-do-nelore",
-   "",
+   "25728-catalogo-do-leilao-em-pdf",
    "banners/91887.jpg"
-  ],
-  [
-   "2026-12-09",
-   "19:00",
-   "3º Leilão Virtual Schangri - Lá Seleção",
-   "Nelore",
-   "Lá Seleção Nelore PO Londrina - PR",
-   "91816-3-leilao-virtual-schangri-la-selecao",
-   "25721-catalogo-do-leilao-em-pdf",
-   "banners/91816.jpg"
   ],
   [
    "2026-12-09",
@@ -180,6 +100,16 @@
    "91909-leilao-maqcampo-live",
    "25723-catalogo-do-leilao-em-pdf",
    "banners/91909.jpg"
+  ],
+  [
+   "2026-12-09",
+   "20:00",
+   "3º Leilão Virtual Schangri - Lá Seleção",
+   "Nelore",
+   "Lá Seleção Nelore PO Londrina - PR",
+   "91816-3-leilao-virtual-schangri-la-selecao",
+   "25724-catalogo-do-leilao-em-pdf",
+   "banners/91816.jpg"
   ],
   [
    "2026-12-10",
@@ -454,10 +384,10 @@
   [
    "2026-12-15",
    "20:00",
-   "Nelore Floc",
+   "1º Leilão Virtual Matrizes do Futuro - Bezerras e Novilhas",
    "Nelore",
-   "Floc Nelore PO Londrina - PR",
-   "91832-nelore-floc",
+   "e Novilhas Nelore PO Londrina - PR",
+   "91832-1-leilao-virtual-matrizes-do-futuro-bezerras-e-novilhas",
    "",
    "banners/91832.jpg"
   ],
@@ -490,6 +420,16 @@
    "91834-leilao-virtual-touros-edap",
    "",
    "banners/91834.jpg"
+  ],
+  [
+   "2026-12-17",
+   "19:00",
+   "Leilão Virtual de Embriões Gen HP",
+   "Outros",
+   "Gen HP Brangus Porto Alegre - RS",
+   "91939-leilao-virtual-de-embrioes-gen-hp",
+   "",
+   "banners/91939.jpg"
   ],
   [
    "2026-12-17",
