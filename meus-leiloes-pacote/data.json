@@ -1,36 +1,6 @@
 {
- "atualizado": "08/12/2026 11:57",
+ "atualizado": "09/12/2026 14:25",
  "L": [
-  [
-   "2026-12-08",
-   "19:00",
-   "1º Leilão Virtual Nelore Xito",
-   "Nelore",
-   "Xito Nelore PO Londrina - PR",
-   "91813-1-leilao-virtual-nelore-xito",
-   "25729-catalogo-do-leilao-em-pdf",
-   "banners/91813.jpg"
-  ],
-  [
-   "2026-12-08",
-   "19:30",
-   "4º Leilão Virtual Estância Sankara",
-   "Equinos",
-   "Sankara Quarto de Milha Londrina - PR",
-   "91866-4-leilao-virtual-estancia-sankara",
-   "",
-   "banners/91866.jpg"
-  ],
-  [
-   "2026-12-08",
-   "20:00",
-   "2º Leilão Virtual Matrizes Mato Verde",
-   "Nelore",
-   "Mato Verde Nelore PO Londrina - PR",
-   "91814-2-leilao-virtual-matrizes-mato-verde",
-   "25704-catalogo-do-leilao-em-pdf",
-   "banners/91814.jpg"
-  ],
   [
    "2026-12-09",
    "09:00",
@@ -53,22 +23,12 @@
   ],
   [
    "2026-12-09",
-   "19:00",
-   "Leilão Gran Reserva Tradição Azul",
-   "Outros",
-   "Ultrablack Londrina - PR",
-   "91863-leilao-gran-reserva-tradicao-azul",
-   "25652-catalogo-do-leilao-em-pdf",
-   "banners/91863.jpg"
-  ],
-  [
-   "2026-12-09",
    "19:30",
    "Leilão Maqcampo - Live",
    "Maquinários",
    "Live OUTROS Londrina - PR",
    "91909-leilao-maqcampo-live",
-   "25723-catalogo-do-leilao-em-pdf",
+   "25737-catalogo-do-leilao-em-pdf",
    "banners/91909.jpg"
   ],
   [
@@ -82,13 +42,23 @@
    "banners/91816.jpg"
   ],
   [
+   "2026-12-09",
+   "20:00",
+   "Leilão Gran Reserva Tradição Azul",
+   "Outros",
+   "Ultrablack Londrina - PR",
+   "91863-leilao-gran-reserva-tradicao-azul",
+   "25652-catalogo-do-leilao-em-pdf",
+   "banners/91863.jpg"
+  ],
+  [
    "2026-12-10",
    "19:30",
    "Leilão Maqcampo - 1ª Etapa",
    "Maquinários",
    "1ª Etapa OUTROS Londrina - PR",
    "91910-leilao-maqcampo-1-etapa",
-   "",
+   "25738-catalogo-do-leilao-em-pdf",
    "banners/91910.jpg"
   ],
   [
@@ -98,7 +68,7 @@
    "Nelore",
    "RS Agropecuária Nelore PO Londrina - PR",
    "91817-leilao-virtual-elite-rs-agropecuaria",
-   "",
+   "25734-catalogo-do-leilao-em-pdf",
    "banners/91817.jpg"
   ],
   [
@@ -138,7 +108,7 @@
    "Nelore",
    "Raça Nelore Nelore PO Teresina - PI",
    "91822-10-leilao-joias-da-raca-nelore",
-   "",
+   "25744-catalogo-do-leilao-em-pdf",
    "banners/91822.jpg"
   ],
   [
@@ -148,7 +118,7 @@
    "Maquinários",
    "2ª Etapa OUTROS Londrina - PR",
    "91911-leilao-maqcampo-2-etapa",
-   "",
+   "25739-catalogo-do-leilao-em-pdf",
    "banners/91911.jpg"
   ],
   [
@@ -166,7 +136,7 @@
    "12:00",
    "22º Leilão Virtual Nelore Ceia 2026",
    "Nelore",
-   "Ceia 2026 Nelore PO Londrina - PR",
+   "PO Londrina - PR",
    "91820-22-leilao-virtual-nelore-ceia-2026",
    "25732-catalogo-do-leilao-em-pdf",
    "banners/91820.jpg"
@@ -178,7 +148,7 @@
    "Maquinários",
    "3ª Etapa OUTROS Londrina - PR",
    "91912-leilao-maqcampo-3-etapa",
-   "",
+   "25740-catalogo-do-leilao-em-pdf",
    "banners/91912.jpg"
   ],
   [
@@ -214,16 +184,6 @@
   [
    "2026-12-12",
    "14:00",
-   "8° Leilão Giro do Gir",
-   "Leite",
-   "Giro do Gir Gir Salvador - BA",
-   "91918-8-leilao-giro-do-gir",
-   "",
-   "banners/91918.jpg"
-  ],
-  [
-   "2026-12-12",
-   "14:00",
    "Leilão Novo Tempo Agropecuária",
    "Leite",
    "Novo Tempo Agropecuária Girolando Londrina - PR",
@@ -248,7 +208,7 @@
    "Maquinários",
    "4ª Etapa OUTROS Londrina - PR",
    "91913-leilao-maqcampo-4-etapa",
-   "",
+   "25741-catalogo-do-leilao-em-pdf",
    "banners/91913.jpg"
   ],
   [
@@ -268,7 +228,7 @@
    "Leite",
    "Fazenda Nova Esperança Girolando Londrina - PR",
    "91901-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
-   "",
+   "25742-catalogo-do-leilao-em-pdf",
    "banners/91901.jpg"
   ],
   [
@@ -278,7 +238,7 @@
    "Outros",
    "Leilão Guarita Origens Brangus Londrina - PR",
    "91919-leilao-guarita-origens",
-   "25730-catalogo-do-leilao-em-pdf",
+   "25745-catalogo-animais-em-sc-pdf",
    "banners/91919.jpg"
   ],
   [
@@ -303,16 +263,6 @@
   ],
   [
    "2026-12-14",
-   "19:00",
-   "Leilão Virtual Nelore Ibaneis",
-   "Nelore",
-   "Ibaneis Nelore PO Londrina - PR",
-   "91829-leilao-virtual-nelore-ibaneis",
-   "",
-   "banners/91829.jpg"
-  ],
-  [
-   "2026-12-14",
    "19:30",
    "6° Mega Remate Máquinas e Implementos",
    "Maquinários",
@@ -320,16 +270,6 @@
    "91929-6-mega-remate-maquinas-e-implementos",
    "",
    "banners/91929.jpg"
-  ],
-  [
-   "2026-12-15",
-   "19:00",
-   "Leilão Virtual Nelore Ibaneis.",
-   "Nelore",
-   "Ibaneis. Nelore PO Londrina - PR",
-   "91831-leilao-virtual-nelore-ibaneis",
-   "",
-   "banners/91831.jpg"
   ],
   [
    "2026-12-15",
