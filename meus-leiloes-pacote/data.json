@@ -1,56 +1,6 @@
 {
- "atualizado": "09/12/2026 14:25",
+ "atualizado": "10/12/2026 15:59",
  "L": [
-  [
-   "2026-12-09",
-   "09:00",
-   "Shopping de Wagyu Fazenda Bonilha",
-   "Outros",
-   "Wagyu Fazenda Bonilha Wagyu Londrina - PR",
-   "91923-shopping-de-wagyu-fazenda-bonilha",
-   "",
-   "banners/91923.jpg"
-  ],
-  [
-   "2026-12-09",
-   "19:00",
-   "2° Leilão Elite Essência do Nelore",
-   "Nelore",
-   "do Nelore Nelore PO Teresina - PI",
-   "91887-2-leilao-elite-essencia-do-nelore",
-   "25728-catalogo-do-leilao-em-pdf",
-   "banners/91887.jpg"
-  ],
-  [
-   "2026-12-09",
-   "19:30",
-   "Leilão Maqcampo - Live",
-   "Maquinários",
-   "Live OUTROS Londrina - PR",
-   "91909-leilao-maqcampo-live",
-   "25737-catalogo-do-leilao-em-pdf",
-   "banners/91909.jpg"
-  ],
-  [
-   "2026-12-09",
-   "20:00",
-   "3º Leilão Virtual Schangri - Lá Seleção",
-   "Nelore",
-   "Lá Seleção Nelore PO Londrina - PR",
-   "91816-3-leilao-virtual-schangri-la-selecao",
-   "25724-catalogo-do-leilao-em-pdf",
-   "banners/91816.jpg"
-  ],
-  [
-   "2026-12-09",
-   "20:00",
-   "Leilão Gran Reserva Tradição Azul",
-   "Outros",
-   "Ultrablack Londrina - PR",
-   "91863-leilao-gran-reserva-tradicao-azul",
-   "25652-catalogo-do-leilao-em-pdf",
-   "banners/91863.jpg"
-  ],
   [
    "2026-12-10",
    "19:30",
@@ -58,7 +8,7 @@
    "Maquinários",
    "1ª Etapa OUTROS Londrina - PR",
    "91910-leilao-maqcampo-1-etapa",
-   "25738-catalogo-do-leilao-em-pdf",
+   "25753-catalogo-do-leilao-em-pdf",
    "banners/91910.jpg"
   ],
   [
@@ -88,7 +38,7 @@
    "Nelore",
    "sexta-feira 11 DEZ Horário 12:00 Sausalito Tarija Experience Nelore PO",
    "91821-sausalito-tarija-experience",
-   "",
+   "25750-catalogo-do-leilao-em-pdf",
    "banners/91821.jpg"
   ],
   [
@@ -108,7 +58,7 @@
    "Nelore",
    "Raça Nelore Nelore PO Teresina - PI",
    "91822-10-leilao-joias-da-raca-nelore",
-   "25744-catalogo-do-leilao-em-pdf",
+   "25751-catalogo-do-leilao-em-pdf",
    "banners/91822.jpg"
   ],
   [
@@ -118,7 +68,7 @@
    "Maquinários",
    "2ª Etapa OUTROS Londrina - PR",
    "91911-leilao-maqcampo-2-etapa",
-   "25739-catalogo-do-leilao-em-pdf",
+   "25754-catalogo-do-leilao-em-pdf",
    "banners/91911.jpg"
   ],
   [
@@ -130,6 +80,16 @@
    "91819-leilao-pintado-fest-2026",
    "",
    "banners/91819.jpg"
+  ],
+  [
+   "2026-12-12",
+   "09:00",
+   "Leilão Pintado Fest 2026.",
+   "Nelore",
+   "Fest 2026. Nelore Pintado Londrina - PR",
+   "91824-leilao-pintado-fest-2026",
+   "",
+   "banners/91824.jpg"
   ],
   [
    "2026-12-12",
@@ -148,18 +108,8 @@
    "Maquinários",
    "3ª Etapa OUTROS Londrina - PR",
    "91912-leilao-maqcampo-3-etapa",
-   "25740-catalogo-do-leilao-em-pdf",
+   "25755-catalogo-do-leilao-em-pdf",
    "banners/91912.jpg"
-  ],
-  [
-   "2026-12-12",
-   "12:00",
-   "Leilão Pintado Fest 2026.",
-   "Nelore",
-   "Fest 2026. Nelore Pintado Londrina - PR",
-   "91824-leilao-pintado-fest-2026",
-   "",
-   "banners/91824.jpg"
   ],
   [
    "2026-12-12",
@@ -168,7 +118,7 @@
    "Nelore",
    "sábado 12 DEZ Horário 12:00 Sausalito Tarija Experience Sunset Nelore PO",
    "91823-sausalito-tarija-experience-sunset",
-   "",
+   "25749-catalogo-do-leilao-em-pdf",
    "banners/91823.jpg"
   ],
   [
@@ -198,7 +148,7 @@
    "Nelore",
    "e Amigos Nelore PO Londrina - PR",
    "91826-ii-leilao-conexao-genetica-e-amigos",
-   "",
+   "25752-catalogo-do-leilao-em-pdf",
    "banners/91826.jpg"
   ],
   [
@@ -208,7 +158,7 @@
    "Maquinários",
    "4ª Etapa OUTROS Londrina - PR",
    "91913-leilao-maqcampo-4-etapa",
-   "25741-catalogo-do-leilao-em-pdf",
+   "25756-catalogo-do-leilao-em-pdf",
    "banners/91913.jpg"
   ],
   [
@@ -258,7 +208,7 @@
    "Nelore",
    "Matrizes Nelore PO Londrina - PR",
    "91830-8-leilao-virtual-nelore-edap-matrizes",
-   "",
+   "25748-catalogo-do-leilao-em-pdf",
    "banners/91830.jpg"
   ],
   [
