@@ -1,26 +1,6 @@
 {
- "atualizado": "10/12/2026 15:59",
+ "atualizado": "11/12/2026 17:13",
  "L": [
-  [
-   "2026-12-10",
-   "19:30",
-   "Leilão Maqcampo - 1ª Etapa",
-   "Maquinários",
-   "1ª Etapa OUTROS Londrina - PR",
-   "91910-leilao-maqcampo-1-etapa",
-   "25753-catalogo-do-leilao-em-pdf",
-   "banners/91910.jpg"
-  ],
-  [
-   "2026-12-10",
-   "20:00",
-   "Leilão Virtual Elite RS Agropecuária",
-   "Nelore",
-   "RS Agropecuária Nelore PO Londrina - PR",
-   "91817-leilao-virtual-elite-rs-agropecuaria",
-   "25734-catalogo-do-leilao-em-pdf",
-   "banners/91817.jpg"
-  ],
   [
    "2026-12-11",
    "09:00",
@@ -38,7 +18,7 @@
    "Nelore",
    "sexta-feira 11 DEZ Horário 12:00 Sausalito Tarija Experience Nelore PO",
    "91821-sausalito-tarija-experience",
-   "25750-catalogo-do-leilao-em-pdf",
+   "25765-catalogo-do-leilao-em-pdf",
    "banners/91821.jpg"
   ],
   [
@@ -68,7 +48,7 @@
    "Maquinários",
    "2ª Etapa OUTROS Londrina - PR",
    "91911-leilao-maqcampo-2-etapa",
-   "25754-catalogo-do-leilao-em-pdf",
+   "25761-catalogo-do-leilao-em-pdf",
    "banners/91911.jpg"
   ],
   [
@@ -78,7 +58,7 @@
    "Nelore",
    "Fest 2026 Nelore Pintado Londrina - PR",
    "91819-leilao-pintado-fest-2026",
-   "",
+   "25758-catalogo-do-leilao-em-pdf",
    "banners/91819.jpg"
   ],
   [
@@ -88,7 +68,7 @@
    "Nelore",
    "Fest 2026. Nelore Pintado Londrina - PR",
    "91824-leilao-pintado-fest-2026",
-   "",
+   "25766-catalogo-do-leilao-em-pdf",
    "banners/91824.jpg"
   ],
   [
@@ -108,7 +88,7 @@
    "Maquinários",
    "3ª Etapa OUTROS Londrina - PR",
    "91912-leilao-maqcampo-3-etapa",
-   "25755-catalogo-do-leilao-em-pdf",
+   "25762-catalogo-do-leilao-em-pdf",
    "banners/91912.jpg"
   ],
   [
@@ -118,7 +98,7 @@
    "Nelore",
    "sábado 12 DEZ Horário 12:00 Sausalito Tarija Experience Sunset Nelore PO",
    "91823-sausalito-tarija-experience-sunset",
-   "25749-catalogo-do-leilao-em-pdf",
+   "25764-catalogo-do-leilao-em-pdf",
    "banners/91823.jpg"
   ],
   [
@@ -138,7 +118,7 @@
    "Leite",
    "Novo Tempo Agropecuária Girolando Londrina - PR",
    "91917-leilao-novo-tempo-agropecuaria",
-   "",
+   "25760-catalogo-do-leilao-em-pdf",
    "banners/91917.jpg"
   ],
   [
@@ -158,7 +138,7 @@
    "Maquinários",
    "4ª Etapa OUTROS Londrina - PR",
    "91913-leilao-maqcampo-4-etapa",
-   "25756-catalogo-do-leilao-em-pdf",
+   "25763-catalogo-do-leilao-em-pdf",
    "banners/91913.jpg"
   ],
   [
@@ -168,7 +148,7 @@
    "Nelore",
    "Fest 2026; Nelore Pintado Londrina - PR",
    "91825-leilao-pintado-fest-2026",
-   "",
+   "25767-catalogo-do-leilao-em-pdf",
    "banners/91825.jpg"
   ],
   [
@@ -214,10 +194,10 @@
   [
    "2026-12-14",
    "19:30",
-   "6° Mega Remate Máquinas e Implementos",
+   "6° Mega Remate Máquinas e Implementos - 1ª Etapa Suprema",
    "Maquinários",
-   "Máquinas e Implementos OUTROS Londrina - PR",
-   "91929-6-mega-remate-maquinas-e-implementos",
+   "1ª Etapa Suprema OUTROS Londrina - PR",
+   "91929-6-mega-remate-maquinas-e-implementos-1-etapa-suprema",
    "",
    "banners/91929.jpg"
   ],
@@ -234,10 +214,10 @@
   [
    "2026-12-15",
    "19:30",
-   "6º Mega Remate Máquinas e Implementos - 1ª Etapa",
+   "6º Mega Remate Máquinas e Implementos - 2ª Etapa Suprema",
    "Maquinários",
-   "1ª Etapa OUTROS Londrina - PR",
-   "91930-6-mega-remate-maquinas-e-implementos-1-etapa",
+   "2ª Etapa Suprema OUTROS Londrina - PR",
+   "91930-6-mega-remate-maquinas-e-implementos-2-etapa-suprema",
    "",
    "banners/91930.jpg"
   ],
@@ -250,6 +230,16 @@
    "91832-1-leilao-virtual-matrizes-do-futuro-bezerras-e-novilhas",
    "",
    "banners/91832.jpg"
+  ],
+  [
+   "2026-12-16",
+   "12:00",
+   "6º Mega Remate Máquinas e Implementos - 3ª Etapa Live DGF",
+   "Maquinários",
+   "Etapa Live DGF OUTROS Londrina - PR",
+   "91942-6-mega-remate-maquinas-e-implementos-3-etapa-live-dgf",
+   "",
+   "banners/91942.jpg"
   ],
   [
    "2026-12-16",
@@ -274,12 +264,22 @@
   [
    "2026-12-16",
    "19:30",
-   "6º Mega Remate Máquinas e Implementos - 2ª Etapa",
+   "6º Mega Remate Máquinas e Implementos - 3ª Etapa",
    "Maquinários",
-   "2ª Etapa OUTROS Londrina - PR",
-   "91932-6-mega-remate-maquinas-e-implementos-2-etapa",
+   "3ª Etapa OUTROS Londrina - PR",
+   "91932-6-mega-remate-maquinas-e-implementos-3-etapa",
    "",
    "banners/91932.jpg"
+  ],
+  [
+   "2026-12-17",
+   "12:00",
+   "6º Mega Remate Máquinas e Implementos - 4ª Etapa Live Us Agr",
+   "Maquinários",
+   "Live Us Agr OUTROS Londrina - PR",
+   "91943-6-mega-remate-maquinas-e-implementos-4-etapa-live-us-agr",
+   "",
+   "banners/91943.jpg"
   ],
   [
    "2026-12-17",
@@ -294,20 +294,20 @@
   [
    "2026-12-17",
    "19:30",
-   "6º Mega Remate Máquinas e Implementos - 3ª Etapa",
+   "6º Mega Remate Máquinas e Implementos - 4ª Etapa Us Agro",
    "Maquinários",
-   "3ª Etapa OUTROS Londrina - PR",
-   "91933-6-mega-remate-maquinas-e-implementos-3-etapa",
+   "Etapa Us Agro OUTROS Londrina - PR",
+   "91933-6-mega-remate-maquinas-e-implementos-4-etapa-us-agro",
    "",
    "banners/91933.jpg"
   ],
   [
    "2026-12-18",
-   "19:30",
-   "6º Mega Remate Máquinas e Implementos - 4ª Etapa",
+   "12:00",
+   "6º Mega Remate Máquinas e Implementos - 5ª Etapa Cocamar",
    "Maquinários",
-   "4ª Etapa OUTROS Londrina - PR",
-   "91926-6-mega-remate-maquinas-e-implementos-4-etapa",
+   "5ª Etapa Cocamar OUTROS Londrina - PR",
+   "91926-6-mega-remate-maquinas-e-implementos-5-etapa-cocamar",
    "",
    "banners/91926.jpg"
   ],
@@ -334,20 +334,20 @@
   [
    "2026-12-19",
    "12:00",
-   "6º Mega Remate Máquinas e Implementos - 5ª Etapa",
+   "6º Mega Remate Máquinas e Implementos - 6ª Etapa Maq Campo",
    "Maquinários",
-   "5ª Etapa OUTROS Londrina - PR",
-   "91931-6-mega-remate-maquinas-e-implementos-5-etapa",
+   "Etapa Maq Campo OUTROS Londrina - PR",
+   "91931-6-mega-remate-maquinas-e-implementos-6-etapa-maq-campo",
    "",
    "banners/91931.jpg"
   ],
   [
    "2026-12-20",
    "09:00",
-   "6º Mega Remate Máquinas e Implementos - 6ª Etapa",
-   "Outros",
-   "6ª Etapa Londrina - PR",
-   "91925-6-mega-remate-maquinas-e-implementos-6-etapa",
+   "6º Mega Remate Máquinas e Implementos - 7ª Etapa",
+   "Maquinários",
+   "7ª Etapa OUTROS Londrina - PR",
+   "91925-6-mega-remate-maquinas-e-implementos-7-etapa",
    "",
    "banners/91925.jpg"
   ],
