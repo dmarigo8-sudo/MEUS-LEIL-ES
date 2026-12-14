@@ -1,66 +1,6 @@
 {
- "atualizado": "13/12/2026 15:33",
+ "atualizado": "14/12/2026 17:05",
  "L": [
-  [
-   "2026-12-13",
-   "09:00",
-   "II Leilão Conexão Genética e Amigos",
-   "Nelore",
-   "e Amigos Nelore PO Londrina - PR",
-   "91826-ii-leilao-conexao-genetica-e-amigos",
-   "25752-catalogo-do-leilao-em-pdf",
-   "banners/91826.jpg"
-  ],
-  [
-   "2026-12-13",
-   "09:00",
-   "Leilão Maqcampo - 4ª Etapa",
-   "Maquinários",
-   "4ª Etapa OUTROS Londrina - PR",
-   "91913-leilao-maqcampo-4-etapa",
-   "25763-catalogo-do-leilao-em-pdf",
-   "banners/91913.jpg"
-  ],
-  [
-   "2026-12-13",
-   "09:00",
-   "Leilão Pintado Fest 2026;",
-   "Nelore",
-   "Fest 2026; Nelore Pintado Londrina - PR",
-   "91825-leilao-pintado-fest-2026",
-   "25770-catalogo-do-leilao-em-pdf",
-   "banners/91825.jpg"
-  ],
-  [
-   "2026-12-13",
-   "09:30",
-   "Leilão Virtual de Liquidação Fazenda Nova Esperança",
-   "Leite",
-   "Fazenda Nova Esperança Girolando Londrina - PR",
-   "91901-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
-   "25742-catalogo-do-leilao-em-pdf",
-   "banners/91901.jpg"
-  ],
-  [
-   "2026-12-13",
-   "10:00",
-   "Leilão Guarita Origens",
-   "Outros",
-   "Leilão Guarita Origens Brangus Londrina - PR",
-   "91919-leilao-guarita-origens",
-   "25745-catalogo-animais-em-sc-pdf",
-   "banners/91919.jpg"
-  ],
-  [
-   "2026-12-13",
-   "11:00",
-   "4° Leilão Tropa Nova Aurora & Amigos",
-   "Equinos",
-   "Amigos Quarto de Milha Londrina - PR",
-   "91846-4-leilao-tropa-nova-aurora-amigos",
-   "",
-   "banners/91846.jpg"
-  ],
   [
    "2026-12-14",
    "19:00",
@@ -78,7 +18,7 @@
    "Maquinários",
    "1ª Etapa Suprema OUTROS Londrina - PR",
    "91929-6-mega-remate-maquinas-e-implementos-1-etapa-suprema",
-   "",
+   "25774-catalogo-do-leilao-em-pdf",
    "banners/91929.jpg"
   ],
   [
@@ -88,7 +28,7 @@
    "Equinos",
    "Garf Ponêis Pônei Porto Alegre - RS",
    "91828-2-leilao-garf-poneis",
-   "",
+   "25780-catalogo-do-leilao-em-pdf",
    "banners/91828.jpg"
   ],
   [
@@ -98,7 +38,7 @@
    "Maquinários",
    "2ª Etapa Suprema OUTROS Londrina - PR",
    "91930-6-mega-remate-maquinas-e-implementos-2-etapa-suprema",
-   "",
+   "25775-catalogo-do-leilao-em-pdf",
    "banners/91930.jpg"
   ],
   [
@@ -118,7 +58,7 @@
    "Maquinários",
    "Etapa Live DGF OUTROS Londrina - PR",
    "91942-6-mega-remate-maquinas-e-implementos-3-etapa-live-dgf",
-   "",
+   "25777-catalogo-do-leilao-em-pdf",
    "banners/91942.jpg"
   ],
   [
@@ -178,7 +118,7 @@
    "Maquinários",
    "Etapa Us Agro OUTROS Londrina - PR",
    "91933-6-mega-remate-maquinas-e-implementos-4-etapa-us-agro",
-   "",
+   "25778-catalogo-do-leilao-em-pdf",
    "banners/91933.jpg"
   ],
   [
@@ -188,7 +128,7 @@
    "Maquinários",
    "5ª Etapa Cocamar OUTROS Londrina - PR",
    "91926-6-mega-remate-maquinas-e-implementos-5-etapa-cocamar",
-   "",
+   "25773-catalogo-do-leilao-em-pdf",
    "banners/91926.jpg"
   ],
   [
@@ -198,8 +138,18 @@
    "Nelore",
    "Convidados Nelore PO São Benedito - CE",
    "91841-2-shopping-nelore-sm-convidados",
-   "",
+   "25779-catalogo-do-shopping-em-pdf",
    "banners/91841.jpg"
+  ],
+  [
+   "2026-12-19",
+   "09:00",
+   "8° Leilão Giro do Gir",
+   "Leite",
+   "Giro do Gir Gir Salvador - BA",
+   "91944-8-leilao-giro-do-gir",
+   "",
+   "banners/91944.jpg"
   ],
   [
    "2026-12-19",
@@ -218,7 +168,7 @@
    "Maquinários",
    "Etapa Maq Campo OUTROS Londrina - PR",
    "91931-6-mega-remate-maquinas-e-implementos-6-etapa-maq-campo",
-   "",
+   "25776-catalogo-do-leilao-em-pdf",
    "banners/91931.jpg"
   ],
   [
@@ -228,7 +178,7 @@
    "Maquinários",
    "7ª Etapa OUTROS Londrina - PR",
    "91925-6-mega-remate-maquinas-e-implementos-7-etapa",
-   "",
+   "25772-catalogo-do-leilao-em-pdf",
    "banners/91925.jpg"
   ],
   [
