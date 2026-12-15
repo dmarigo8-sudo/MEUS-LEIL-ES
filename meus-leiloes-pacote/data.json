@@ -1,26 +1,6 @@
 {
- "atualizado": "14/12/2026 17:05",
+ "atualizado": "15/12/2026 20:53",
  "L": [
-  [
-   "2026-12-14",
-   "19:00",
-   "8° Leilão Virtual Nelore Edap - Matrizes",
-   "Nelore",
-   "Matrizes Nelore PO Londrina - PR",
-   "91830-8-leilao-virtual-nelore-edap-matrizes",
-   "25748-catalogo-do-leilao-em-pdf",
-   "banners/91830.jpg"
-  ],
-  [
-   "2026-12-14",
-   "19:30",
-   "6° Mega Remate Máquinas e Implementos - 1ª Etapa Suprema",
-   "Maquinários",
-   "1ª Etapa Suprema OUTROS Londrina - PR",
-   "91929-6-mega-remate-maquinas-e-implementos-1-etapa-suprema",
-   "25774-catalogo-do-leilao-em-pdf",
-   "banners/91929.jpg"
-  ],
   [
    "2026-12-15",
    "19:30",
@@ -38,7 +18,7 @@
    "Maquinários",
    "2ª Etapa Suprema OUTROS Londrina - PR",
    "91930-6-mega-remate-maquinas-e-implementos-2-etapa-suprema",
-   "25775-catalogo-do-leilao-em-pdf",
+   "25783-catalogo-do-leilao-em-pdf",
    "banners/91930.jpg"
   ],
   [
@@ -54,10 +34,10 @@
   [
    "2026-12-16",
    "12:00",
-   "6º Mega Remate Máquinas e Implementos - 3ª Etapa Live DGF",
+   "6º Mega Remate Máquinas e Implementos - Live Tratorcase",
    "Maquinários",
-   "Etapa Live DGF OUTROS Londrina - PR",
-   "91942-6-mega-remate-maquinas-e-implementos-3-etapa-live-dgf",
+   "Live Tratorcase OUTROS Londrina - PR",
+   "91942-6-mega-remate-maquinas-e-implementos-live-tratorcase",
    "25777-catalogo-do-leilao-em-pdf",
    "banners/91942.jpg"
   ],
@@ -84,11 +64,11 @@
   [
    "2026-12-16",
    "19:30",
-   "6º Mega Remate Máquinas e Implementos - 3ª Etapa",
+   "6º Mega Remate Máquinas e Implementos - 3ª Etapa Tratorcase",
    "Maquinários",
-   "3ª Etapa OUTROS Londrina - PR",
-   "91932-6-mega-remate-maquinas-e-implementos-3-etapa",
-   "",
+   "3ª Etapa Tratorcase OUTROS Londrina - PR",
+   "91932-6-mega-remate-maquinas-e-implementos-3-etapa-tratorcase",
+   "25785-catalogo-do-leilao-em-pdf",
    "banners/91932.jpg"
   ],
   [
@@ -104,11 +84,11 @@
   [
    "2026-12-17",
    "19:00",
-   "Leilão Virtual de Embriões Gen HP",
+   "Leilão Virtual de Embriões Gen HP - Etapa Mercogenética",
    "Outros",
-   "Gen HP Brangus Porto Alegre - RS",
-   "91939-leilao-virtual-de-embrioes-gen-hp",
-   "",
+   "Etapa Mercogenética Brangus Porto Alegre - RS",
+   "91939-leilao-virtual-de-embrioes-gen-hp-etapa-mercogenetica",
+   "25787-catalogo-do-leilao-em-pdf",
    "banners/91939.jpg"
   ],
   [
@@ -118,17 +98,17 @@
    "Maquinários",
    "Etapa Us Agro OUTROS Londrina - PR",
    "91933-6-mega-remate-maquinas-e-implementos-4-etapa-us-agro",
-   "25778-catalogo-do-leilao-em-pdf",
+   "25786-catalogo-do-leilao-em-pdf",
    "banners/91933.jpg"
   ],
   [
    "2026-12-18",
-   "12:00",
-   "6º Mega Remate Máquinas e Implementos - 5ª Etapa Cocamar",
+   "14:00",
+   "6º Mega Remate Máquinas e Implementos - 5ª Etapa DGF",
    "Maquinários",
-   "5ª Etapa Cocamar OUTROS Londrina - PR",
-   "91926-6-mega-remate-maquinas-e-implementos-5-etapa-cocamar",
-   "25773-catalogo-do-leilao-em-pdf",
+   "5ª Etapa DGF OUTROS Londrina - PR",
+   "91926-6-mega-remate-maquinas-e-implementos-5-etapa-dgf",
+   "25782-catalogo-do-leilao-em-pdf",
    "banners/91926.jpg"
   ],
   [
@@ -168,17 +148,17 @@
    "Maquinários",
    "Etapa Maq Campo OUTROS Londrina - PR",
    "91931-6-mega-remate-maquinas-e-implementos-6-etapa-maq-campo",
-   "25776-catalogo-do-leilao-em-pdf",
+   "25784-catalogo-do-leilao-em-pdf",
    "banners/91931.jpg"
   ],
   [
    "2026-12-20",
    "09:00",
-   "6º Mega Remate Máquinas e Implementos - 7ª Etapa",
+   "6º Mega Remate Máquinas e Implementos - 7ª Etapa Jumasa",
    "Maquinários",
-   "7ª Etapa OUTROS Londrina - PR",
-   "91925-6-mega-remate-maquinas-e-implementos-7-etapa",
-   "25772-catalogo-do-leilao-em-pdf",
+   "7ª Etapa Jumasa OUTROS Londrina - PR",
+   "91925-6-mega-remate-maquinas-e-implementos-7-etapa-jumasa",
+   "25781-catalogo-do-leilao-em-pdf",
    "banners/91925.jpg"
   ],
   [
@@ -210,6 +190,16 @@
    "91928-shopping-semen-nelore",
    "",
    "banners/91928.jpg"
+  ],
+  [
+   "2027-01-14",
+   "19:00",
+   "Leilão Haras Yoshimura",
+   "Equinos",
+   "Yoshimura Quarto de Milha Dracena - SP",
+   "91920-leilao-haras-yoshimura",
+   "",
+   "banners/91920.jpg"
   ]
  ]
 }
