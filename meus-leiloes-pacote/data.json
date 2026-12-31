@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 08:21",
+ "atualizado": "31/12/2026 08:41",
  "L": [
   [
    "2026-12-31",
@@ -150,6 +150,16 @@
    "91904-nelore-zoller",
    "",
    "banners/91904.jpg"
+  ],
+  [
+   "2027-01-30",
+   "12:00",
+   "Nelore Zoller.",
+   "Nelore",
+   "Zoller. Nelore PO Campo Grande - MS",
+   "91908-nelore-zoller",
+   "",
+   "banners/91908.jpg"
   ]
  ]
 }
